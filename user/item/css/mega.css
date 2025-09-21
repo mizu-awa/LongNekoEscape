@@ -1,0 +1,25 @@
+﻿/* アイテムの設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+/* アイテムサムネイルの設定 */
+#item_list [name="mega"]{
+	/* 背景 */
+	background-image: url("../../media/image/item/mega.png");
+}
+
+/* アイテム表示画面の設定 */
+#item_view [name="mega"]{
+	/* 背景 */
+	background-image: url("../../media/image/item/mega.png");
+}
+
+#item_view [name="mega"] [name="zentai"][data-status="0"]{
+	/* 配置 */
+	top: 10%;
+	left: 15%;
+	
+	/* サイズ */
+	width: 70%;
+	height: 75%;
+}

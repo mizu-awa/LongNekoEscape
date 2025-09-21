@@ -1,0 +1,38 @@
+﻿/* 個別シーンに関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+#scenes [name="scene_left"]{
+	background-image: url("../../media/image/background/left.png");
+}
+
+#scenes [name="scene_left"] [name="tonari"][data-status="0"]{
+	/* 配置 */
+	top: 12%;
+	left: 15%;
+	
+	/* サイズ */
+	width: 68%;
+	height: 70%;
+}
+
+#scenes [name="scene_left"] [name="mi"][data-status="0"]{
+	/* 配置 */
+	top: 26%;
+	left: 16%;
+	
+	/* サイズ */
+	width: 8%;
+	height: 10%;
+}
+
+#scenes [name="scene_left"] [name="mi2"][data-status="0"]{
+	/* 配置 */
+	top: 31%;
+	left: 35%;
+	
+	/* サイズ */
+	width: 8%;
+	height: 10%;
+}
+

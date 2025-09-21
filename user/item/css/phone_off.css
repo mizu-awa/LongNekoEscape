@@ -1,0 +1,39 @@
+﻿/* アイテムの設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+/* アイテムサムネイルの設定 */
+#item_list [name="phone_off"]{
+	/* 背景 */
+	background-image: url("../../media/image/item/phone_off.png");
+}
+
+/* アイテム表示画面の設定 */
+#item_view [name="phone_off"]{
+	/* 背景 */
+	background-image: url("../../media/image/item/phone_off.png");
+}
+
+#item_view [name="phone_off"] [name="zentai"][data-status="0"]{
+	/* 配置 */
+	top: 7%;
+	left: 30%;
+	
+	/* サイズ */
+	width: 38%;
+	height: 88%;
+}
+
+#item_view [name="phone_off"] [name="button"][data-status="0"]{
+	/* 配置 */
+	top: 78%;
+	left: 45%;
+	
+	/* サイズ */
+	width: 9%;
+	height: 13%;
+	
+	/* 円形 */
+	border-radius: 100%;
+}
+

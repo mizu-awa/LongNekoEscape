@@ -1,0 +1,80 @@
+﻿/* テキストボックス・名前ボックスに関する設定 */
+/* 原則、このファイルには変更を加えないこと */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+
+#text_box{
+	/* 配置 */
+	position: absolute;
+
+	/* 表示 */
+	display: none;
+
+	/* サイズ */
+	box-sizing: border-box;
+}
+
+#click_box{
+	/* 配置 */
+	position: absolute;
+	top: 0;
+	left: 0;
+
+	/* 表示 */
+	display: none;
+	
+	/* サイズ */
+	width: 100%;
+	height: 100%;
+}
+
+
+#name_text{
+	/* 配置 */
+	position: absolute;
+	
+	/* 表示 */
+	display: none;
+}
+
+
+#text_box_content{
+	/* 表示 */
+	display: flex;
+
+	/* サイズ */
+	width: 100%;
+	height: 100%;
+}
+
+#text_box_image{
+	/* サイズ */
+	width: 0;
+	
+	/* 表示 */
+	display: none;
+
+	/* フレックスアイテム（比率） */
+	flex-grow: var(--face-image-ratio);
+	flex-shrink: var(--face-image-ratio);
+}
+
+#text_box_text{
+	/* サイズ */
+	width: 0;
+
+	/* フレックスアイテム（比率） */
+	flex-grow: var(--text-box-ratio);
+	flex-shrink: var(--text-box-ratio);
+}
+
+#text_box_text p{
+	/* サイズ */
+	width: 100%;
+	height: 100%;
+	box-sizing: border-box;
+
+	margin: 0;
+}
+

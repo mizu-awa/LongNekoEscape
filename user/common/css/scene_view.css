@@ -1,0 +1,58 @@
+﻿/* シーン全体に関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+/* 上下左右ボタン */
+.direction{
+	/* 背景色（透明にしたい場合は削除） */
+	background-color: orange;
+	
+	/* 背景画像（不要な場合は削除） */
+	background-image: url("");
+
+	/* 透明度（1で不透明） */
+	opacity: 0.3;
+}
+
+/* 上下左右ボタン（マウスオーバー時） */
+.direction:hover{
+	/* 透明度（1で不透明） */
+	opacity: 0.5;	/* デフォルト設定 */
+}
+
+/* 上ボタン */
+.direction[name="up"]{
+	/* 背景画像（不要な場合は削除） */
+	background-image: url("");
+	
+	/* 幅（%推奨） */
+	height: 10%;
+}
+
+/* 下ボタン */
+.direction[name="down"]{
+	/* 背景画像（不要な場合は削除） */
+	background-image: url("");
+	
+	/* 幅（%推奨） */
+	height: 10%;
+}
+
+/* 左ボタン */
+.direction[name="left"]{
+	/* 背景画像（不要な場合は削除） */
+	background-image: url("");
+	
+	/* 幅（%推奨） */
+	width: 8%;
+}
+
+/* 右ボタン */
+.direction[name="right"]{
+	/* 背景画像（不要な場合は削除） */
+	background-image: url("");
+	
+	/* 幅（%推奨） */
+	width: 8%;
+}
+

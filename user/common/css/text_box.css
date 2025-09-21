@@ -1,0 +1,67 @@
+﻿/* テキストボックス・名前ボックスに関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+/* テキストボックス全体 */
+:root{
+	/* キャラクター顔画像表示部分の比 */
+	--face-image-ratio: 1;
+	/* テキスト表示部分の比 */
+	--text-box-ratio: 3;
+}
+
+/* テキストボックス全体 */
+#text_box{
+	/* 配置 */
+	bottom: 1%;
+	left: 1%;
+
+	/* サイズ */
+	width: 98%;
+	height: 25%;
+
+	/* ボーダー */
+	border: black 1px solid;
+
+}
+
+/* 名前表示部分 */
+#name_text{
+	/* 配置 */
+	bottom: 100%;
+	left: -0.2%;
+
+	/* サイズ */
+	min-height: 20%;
+	min-width: 20%;
+	
+	/* パディング */
+	padding: 0.5% 1%;
+
+	/* 背景色 */
+	background-color: rgba(255,255,255,0.9);
+	
+	/* ボーダー */
+	border: 1px solid black;
+
+	/* テキストの位置 */
+	text-align: left;
+}
+
+/* キャラクター顔画像表示部分 */
+#text_box_image{
+	/* 背景色 */
+	background-color: white;
+}
+
+/* テキスト表示部分 */
+#text_box_text{
+	/* 背景色 */
+	background-color: rgba(255,255,255,0.9);
+}
+
+#text_box_text p{
+	/* パディング */
+	padding: 1% 2%;
+}
+

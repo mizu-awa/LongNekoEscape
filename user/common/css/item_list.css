@@ -1,0 +1,57 @@
+﻿/* アイテムリストに関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+/* level-up Internet Explorerの場合、設定が無効（現状強制640px,0.6,3,1) */
+/* アイテムリスト全体 */
+:root{
+	/* 横に何個並べたいか */
+	--item-list-n: 2;
+}
+
+/* アイテムリスト背景 */
+#item_list{
+	/* 背景色 */
+	background-color: white;
+	
+	/* ボーダー */
+	border-left: 1px solid black;
+}
+
+/* アイテムサムネイル */
+.item_thumbnail{
+	/* ボーダー */
+	border: 2px solid gray;
+	
+	/* 背景色 */
+	background-color: white;
+}
+
+.item_thumbnail:before{
+	/* 横に対する縦の比 */
+	padding-bottom: 100%;
+}
+
+/* アイテムサムネイル（マウスオーバー時） */
+.item_thumbnail[data-get="yes"]:hover{
+	/* 色 */
+	opacity: 0.7;
+}
+
+/* アイテムサムネイル（未取得） */
+.item_thumbnail[data-get="no"]{
+	/* 表示しない */
+	display: none;
+}
+
+/* アイテムサムネイル（破棄） */
+.item_thumbnail[data-get="dis"]{
+	/* 背景色 */
+	display: none;
+}
+
+/* アイテムサムネイル（選択） */
+.item_thumbnail[data-select="yes"]{
+	/* ボーダー */
+	border: 2px solid red;
+}

@@ -1,0 +1,82 @@
+﻿/* アイテムリストに関する設定 */
+/* 原則、このファイルには変更を加えないこと */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+#item_list{
+
+	/* スクロールバー非表示 */
+	overflow-y: scroll;	
+	-ms-overflow-style: none;    /* IE, Edge 対応 */
+	scrollbar-width: none;       /* Firefox 対応（非対応になる可能性あり） */
+
+	/* サイズ */
+	width: 0;
+	
+	/*表示対策*/
+	font-size: 0;
+	
+	/* 上部パディング */
+	padding-top: 1.5%;
+}
+
+/* スクロールバー非表示 */
+#item_list::-webkit-scrollbar{/* Chrome, Safari 対応 */
+	display:none;
+}
+
+.item_thumbnail{
+	/* 表示 */
+	display: inline-block;
+
+	/* サイズ */
+	box-sizing: border-box;
+	
+	/* 横幅 */
+	width: calc( 85% / var(--item-list-n) );
+	
+	/* マージン */
+	margin-left: calc( 15% / ( var(--item-list-n) + 1) );
+	margin-bottom: calc( 15% / ( var(--item-list-n) + 1) );
+	
+	/* 背景 */
+	background-clip: border-box;
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center center;
+}
+
+.item_thumbnail:before{
+	/* コンテント作成 */
+	content: "";
+
+	/* 表示 */
+	display: block;
+}
+
+/* level-up 縦並び */
+/*#item_list{
+	width: 100%;
+	height: 0;
+}
+
+
+#item_list{
+	padding-top: 0%;
+}
+
+.item_thumbnail{
+	writing-mode: vertical-lr;
+
+	height: calc( 85% / var(--item-list-n) );
+
+	
+	margin: 0;
+	margin-left: calc( 15% / ( var(--item-list-n) + 1) );
+	margin-top: calc( 15% / ( var(--item-list-n) + 1) );
+}
+
+.item_thumbnail:before{
+	display: none;
+}*/
+

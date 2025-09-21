@@ -1,0 +1,305 @@
+getNowScene()
+	説明	：現在表示中のシーンを取得する
+	引数	：なし
+	戻り値	：Element 現在表示中のシーン
+	
+getNowSceneName()
+	説明	：現在表示中のシーン名を取得する
+	引数	：なし
+	戻り値	：String 現在表示中のシーン名
+	
+getSceneElement( sceneName )
+	説明	：シーン名からシーンを取得する
+	引数	：String シーン名
+	戻り値	：Element シーン
+	
+moveScene( sceneName )
+	説明	：シーン遷移を行う
+	引数	：String 遷移先のシーン名
+	戻り値	：なし
+	
+runVisitedSceneEvent( sceneName )
+	説明	：シーン訪問時のイベントを実行する
+	引数	：String シーン名
+	戻り値	：なし
+	
+pushDirectionButton( button )
+	説明	：上下左右ボタン押下時のイベントを実行する
+	引数	：Element ボタン
+	戻り値	：なし
+
+getObject( sceneName, objName )
+	説明	：シーン名とオブジェクト名からオブジェクトエレメントを取得する
+	引数	：String シーン名, String オブジェクト名
+	戻り値	：Element オブジェクト
+	
+showObject( sceneName, objName )
+	説明	：オブジェクトを表示状態にする
+	引数	：String シーン名, String オブジェクト名
+	戻り値	：なし
+	
+hideObject( sceneName, objName )
+	説明	：オブジェクトを非表示状態にする
+	引数	：String シーン名, String オブジェクト名
+	戻り値	：なし
+	
+changeObjectStatus( sceneName, objName, statusNum )
+	説明	：オブジェクトの状態を変化させる
+	引数	：String シーン名, String オブジェクト名, String ステータス番号
+	戻り値	：なし
+	
+onclickObject( obj )
+	説明	：オブジェクトのクリックイベントを実行させる
+	引数	：Element オブジェクト
+	戻り値	：なし
+	
+checkPointOverlap( obj , x , y )
+	説明	：ある座標がオブジェクトと重なっているかどうかを判定する
+	引数	：Element オブジェクト, Number x座標, Number y座標
+	戻り値	：Boolean 重なり判定
+	
+checkOverlap( obj1 , obj2 )
+	説明	：オブジェクト同士が重なっているかどうかを判定する
+	引数	：Element オブジェクト, Element オブジェクト
+	戻り値	：Boolean 重なり判定
+	
+checkOverlapSub( obj1 , obj2 )
+	説明	：オブジェクト2の四隅の点のいずれかが、オブジェクト1に重なっていたらtrueを返す
+	引数	：Element オブジェクト, Element オブジェクト
+	戻り値	：Boolean 重なり判定
+	
+checkInclusion( obj1 , obj2 )
+	説明	：オブジェクト2がオブジェクト1の中に入っていたらtrueを返す
+	引数	：Element 外側オブジェクト, Element 内側オブジェクト
+	戻り値	：Boolean 重なり判定
+	
+checkOverlapByObjName( objName1 , objName2 )
+	説明	：オブジェクト名から重なり判定を行う
+	引数	：String オブジェクト名, String オブジェクト名
+	戻り値	：Boolean 重なり判定
+	
+checkInclusionByObjName( objName1 , objName2 )
+	説明	：オブジェクト2がオブジェクト1の中に入っていたらtrueを返す
+	引数	：String オブジェクト名, String オブジェクト名
+	戻り値	：Boolean 重なり判定
+	
+getItemThumbnailObject( itemName )
+	説明	：アイテム名からアイテムサムネイルエレメントを取得
+	引数	：String アイテム名
+	戻り値	：Element アイテムサムネイル
+	
+getItem( itemName )
+	説明	：アイテムを取得する
+	引数	：String アイテム名
+	戻り値	：なし
+	
+discardItem( itemName )
+	説明	：アイテムを破棄する
+	引数	：String アイテム名
+	戻り値	：なし
+	
+returnItem( itemName )
+	説明	：アイテムを未取得状態に戻す
+	引数	：String アイテム名
+	戻り値	：なし
+	
+	
+disSelectAllItem()
+	説明	：すべてのアイテムを非選択状態にする
+	引数	：なし
+	戻り値	：なし
+	
+onclickItemThumbnail( itemThumbnail )
+	説明	：アイテムサムネイルクリック時のイベント
+	引数	：Element アイテムサムネイル
+	戻り値	：なし
+	
+selectItem( itemName )
+	説明	：アイテムサムネイルを選択状態にする
+	引数	：String アイテム名
+	戻り値	：なし
+	
+getSelectedItem()
+	説明	：選択状態のアイテムを取得
+	引数	：なし
+	戻り値	：Element アイテムサムネイル
+	
+getSelectedItemName()
+	説明	：選択状態のアイテム名を取得
+	引数	：なし
+	戻り値	：String アイテム名
+	
+openItemWindow( itemName )
+	説明	：アイテムウィンドウを開く
+	引数	：String アイテム名
+	戻り値	：なし
+	
+closeItemWindow()
+	説明	：アイテムウィンドウを閉じる
+	引数	：なし
+	戻り値	：なし
+	
+getSelectedItemView()
+	説明	：現在ウィンドウを開いているアイテムを取得
+	引数	：なし
+	戻り値	：Element アイテム
+	
+getItemObject( itemName, objName )
+	説明	：アイテムオブジェクトを取得
+	引数	：String アイテム名, String オブジェクト名
+	戻り値	：Element アイテムオブジェクト
+	
+showItemObject( itemName, objName )
+	説明	：アイテムオブジェクトを表示状態にする
+	引数	：String アイテム名, String オブジェクト名
+	戻り値	：なし
+	
+hideItemObject( itemName, objName )
+	説明	：アイテムオブジェクトを非表示状態にする
+	引数	：String アイテム名, String オブジェクト名
+	戻り値	：なし
+	
+changeStatusItemObject( itemName, objName, statusNum )
+	説明	：アイテムオブジェクトの状態を変化させる
+	引数	：String アイテム名, String オブジェクト名, String 状態番号
+	戻り値	：なし
+	
+playBGM( fileName , loop )
+	説明	：BGMを再生する
+	引数	：String ファイルパス, Boolean ループの有無
+	戻り値	：なし
+	
+stopBGM()
+	説明	：BGMを停止する
+	引数	：なし
+	戻り値	：なし
+	
+playSE( fileName )
+	説明	：SEを再生する
+	引数	：String ファイルパス
+	戻り値	：なし
+	
+upVolumeBGM()
+	説明	：BGMの音量を上げる
+	引数	：なし
+	戻り値	：なし
+	
+downVolumeBGM()
+	説明	：BGMの音量を下げる
+	引数	：なし
+	戻り値	：なし
+	
+changeVolumeBGM( volume )
+	説明	：BGMの音量を変える
+	引数	：Number 音量（0～1.0）
+	戻り値	：なし
+	
+upVolumeBGM()
+	説明	：SEの音量を上げる
+	引数	：なし
+	戻り値	：なし
+	
+downVolumeSE()
+	説明	：SEの音量を下げる
+	引数	：なし
+	戻り値	：なし
+	
+changeVolumeSE( volume )
+	説明	：SEの音量を変える
+	引数	：Number 音量（0～1.0）
+	戻り値	：なし
+	
+setValue( variable , value )
+	説明	：変数に値をセット
+	引数	：String 変数名, 型指定なし 値
+	戻り値	：なし
+	
+getValue( variable )
+	説明	：変数の値を参照
+	引数	：String 変数名
+	戻り値	：型指定なし 値
+	
+startTimer( timer )
+	説明	：タイマの開始/再開
+	引数	：String タイマ名
+	戻り値	：なし
+	
+stopTimer( timer )
+	説明	：タイマの一時停止
+	引数	：String タイマ名
+	戻り値	：なし
+	
+getCountTimer( timer )
+	説明	：タイマのカウントを取得
+	引数	：String タイマ名
+	戻り値	：Number カウント
+	
+save( num )
+	説明	：セーブ
+	引数	：Number スロット番号
+	戻り値	：なし
+
+load( num )
+	説明	：ロード
+	引数	：Number スロット番号
+	戻り値	：なし
+	
+showTextBox( text )
+	説明	：テキストを表示
+	引数	：String テキスト
+	戻り値	：なし
+	
+showTextNameBox( name , text )
+	説明	：テキストと人物名を表示
+	引数	：String 名前, String テキスト
+	戻り値	：なし
+	
+showTextNameImgBox( name , imgUrl , text )
+	説明	：テキストと人物画像と人物名を表示
+	引数	：String 名前, String 人物画像URL, String テキスト
+	戻り値	：なし
+	
+deleteTextBox()
+	説明	：テキストと人物画像と人物名を削除
+	引数	：なし
+	戻り値	：なし
+	
+getCharacterImage( crl )
+	説明	：立ち絵のエレメントを取得
+	引数	：String 立ち絵位置（左=l 中央=c 右=r）
+	戻り値	：Element 立ち絵
+	
+showCharacterImage( crl , imgUrl )
+	説明	：立ち絵を表示
+	引数	：String 立ち絵位置（左=l 中央=c 右=r）, String 画像URL
+	戻り値	：なし
+	
+deleteCharacterImage( crl )
+	説明	：位置を指定して立ち絵を消去
+	引数	：String 立ち絵位置（左=l 中央=c 右=r）
+	戻り値	：なし
+	
+deleteAllcharacterImage()
+	説明	：立ち絵を全消去
+	引数	：なし
+	戻り値	：なし
+	
+sequenceEvent( array )
+	説明	：クリックで順番に発生するイベントを起こす
+	引数	：Array イベント配列
+	戻り値	：なし
+	
+getMousePointX()
+	説明	：マウスのX座標を取得
+	引数	：なし
+	戻り値	：Number マウスのX座標
+	
+getMousePointY()
+	説明	：マウスのY座標を取得
+	引数	：なし
+	戻り値	：Number マウスのY座標
+	
+checkOverlapMouse()
+	説明	：マウスとオブジェクトの重なり判定
+	引数	：なし
+	戻り値	：Boolean 重なり判定

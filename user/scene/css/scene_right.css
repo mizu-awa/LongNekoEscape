@@ -1,0 +1,18 @@
+﻿/* 個別シーンに関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+#scenes [name="scene_right"]{
+	background-image: url("../../media/image/background/right.png");
+}
+
+#scenes [name="scene_right"] [name="monooki"][data-status="0"]{
+	/* 配置 */
+	top: 5%;
+	left: 36%;
+	
+	/* サイズ */
+	width: 44%;
+	height: 90%;
+}
+

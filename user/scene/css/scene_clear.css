@@ -1,0 +1,18 @@
+﻿/* 個別シーンに関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+#scenes [name="scene_clear"]{
+	background-image: url("../../media/image/background/clear.png");
+	animation: clearAnime 0.5s ease-in 1s infinite alternate both;
+}
+
+@keyframes clearAnime{
+	from{
+		background-color: pink;
+	}
+	to{
+		background-color: blue;
+	}
+}
+

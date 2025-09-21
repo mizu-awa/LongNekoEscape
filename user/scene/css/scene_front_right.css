@@ -1,0 +1,47 @@
+﻿/* 個別シーンに関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+#scenes [name="scene_front_right"]{
+	background-image: url("../../media/image/background/front_right.png");
+}
+
+#scenes [name="scene_front_right"] [name="ana"][data-status="0"]{
+	/* 配置 */
+	top: 90%;
+	left: 35%;
+	
+	/* サイズ */
+	width: 30%;
+	height: 8%;
+	
+	/* 円形 */
+	border-radius: 100%;
+}
+
+#scenes [name="scene_front_right"] [name="ana"][data-status="1"]{
+	/* 配置 */
+	top: 90%;
+	left: 35%;
+	
+	/* サイズ */
+	width: 30%;
+	height: 8%;
+	
+	/* 円形 */
+	border-radius: 100%;
+	
+	/* 色 */
+	background-color: black;
+}
+
+#scenes [name="scene_front_right"] [name="mado"][data-status="0"]{
+	/* 配置 */
+	top: 20%;
+	left: 15%;
+	
+	/* サイズ */
+	width: 70%;
+	height: 60%;
+}
+

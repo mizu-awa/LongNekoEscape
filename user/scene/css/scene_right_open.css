@@ -1,0 +1,23 @@
+﻿/* 個別シーンに関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+#scenes [name="scene_right_open"]{
+	background-image: url("../../media/image/background/right_open.png");
+}
+
+#scenes [name="scene_right_open"] [name="mega"][data-status="0"]{
+	/* 配置 */
+	top: 70%;
+	left: 60%;
+	
+	/* サイズ */
+	width: 20%;
+	height: 20%;
+	
+	/* 背景 */
+	background-image: url("../../media/image/item/mega.png");
+}
+#scenes [name="scene_right_open"] [name="mega"][data-status="1"]{
+	display: none;
+}

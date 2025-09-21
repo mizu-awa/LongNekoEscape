@@ -1,0 +1,17 @@
+﻿/* アイテム表示画面の設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+#item_view{
+	/* 配置 */
+	top: 10%;
+	left: 20%;
+	
+	/* サイズ */
+	width: 60%;
+	height: 50%;
+
+	/* 背景色 */
+	background-color: white;
+}
+

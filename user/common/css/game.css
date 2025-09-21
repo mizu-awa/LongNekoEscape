@@ -1,0 +1,34 @@
+﻿/* ゲーム全体に関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+/* ゲーム全体 */
+:root{
+	/* 最大の横幅 */
+	--game-max-width: 640px;
+	
+	/* 横に対する縦の比(数値) */
+	--game-aspect: 0.6;
+	
+	/* シーン部分の比 */
+	--scene-ratio: 4;
+	
+	/* アイテムリスト部分の比 */
+	--item-list-ratio: 1;
+}
+
+/* ゲーム全体 */
+#game{
+	/* 背景色 */
+	background-color: black;
+
+	/* デフォルト フォントサイズ */
+	font-size: 16px;
+	
+	/* カーソル */
+	cursor: pointer;
+	
+	/* 枠線 */
+	border: 1px solid black;
+}
+

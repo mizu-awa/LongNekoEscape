@@ -1,0 +1,130 @@
+﻿/* ゲーム全体に関する設定 */
+/* 原則、このファイルには変更を加えないこと */
+
+@charset "utf-8";/*文字コードの設定*/
+
+/* 全体のマージン・パディングを0にする */
+*{
+	margin: 0;
+	padding: 0;
+}
+
+#game{
+	/* 配置 */
+	position: relative;
+
+	/* マージン */
+	margin: 0 auto;
+
+	/* サイズ */
+	width: 100vw;
+
+	/* 選択設定 */
+	user-select: none;
+}
+
+/* min関数はAndroid版OperaおよびAndroid版Firefoxに非対応のため、条件分岐 */
+@supports ( width: min(1px,1px) ){
+	#game{
+		/* 最大横幅 */
+		max-width: min( calc( 100vh / var(--game-aspect) ) , var(--game-max-width) );
+		
+		/* 上下中央揃え */
+		top: calc( 50vh - (  min( ( 100vh / var(--game-aspect) ) , var(--game-max-width) , 100vw ) * var(--game-aspect) * 0.5 ) );
+	}
+}
+
+@supports ( not ( width: min(1px,1px) )  ){
+	#game{
+		/* 最大横幅 */
+		max-width: calc( 100vh / var(--game-aspect) );
+		
+		/* 上下中央揃え無効 */
+		top: 0;
+	}
+}
+
+#game:before{
+	/* コンテント作成 */
+	content: "";
+
+	/* 表示 */
+	display: block;
+	
+	/* padding(縦横比維持) */
+	padding-bottom: calc( 100% * var(--game-aspect) );
+
+}
+
+#game_view{
+	/* 配置 */
+	position: absolute;
+	top: 0;
+	left: 0;
+
+	/* 表示 */
+	display: flex;
+
+	/*サイズ*/
+	width: 100%;
+	height: 100%;
+}
+
+.object{
+	/* 配置 */
+	position: absolute;
+	
+	background-color: transparent;
+	/* デバッグ用表示 */
+	/*border: 1px dashed red;*/
+	
+	/* 背景 */
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center center;
+}
+
+#scene_view{
+	/* 配置 */
+	position: relative;
+
+	/* 表示 */
+	overflow: hidden;
+
+	/* サイズ */
+	width: 0;
+
+	/* 背景 */
+	background-color: blue;
+	
+	/* フレックスアイテム（比率） */
+	flex-grow: var(--scene-ratio);
+	flex-shrink: var(--scene-ratio);
+}
+
+/* シーン：アイテムリスト比率 */
+#item_list{
+	/*フレックスアイテム（比率）*/
+	flex-grow: var(--item-list-ratio);
+	flex-shrink: var(--item-list-ratio);
+}
+
+/* 表示・非表示 */
+[data-visible="yes"]{
+	display: block;
+}
+
+[data-visible="no"]{
+	display: none;
+}
+
+/* level-up 縦並び */
+/*#game_view{
+	flex-direction: column;
+}
+
+#scene_view{
+	height: 0;
+	width: 100%;
+}*/
+

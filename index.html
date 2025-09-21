@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!--------------------- CSSリンク ------------------------>
+<!----------- デフォルト（システム） ------------->
+<link rel="stylesheet" type="text/css" href="system/css/item_view.css">
+<link rel="stylesheet" type="text/css" href="system/css/text_box.css">
+<link rel="stylesheet" type="text/css" href="system/css/character_image.css">
+<link rel="stylesheet" type="text/css" href="system/css/item_list.css">
+<link rel="stylesheet" type="text/css" href="system/css/scene_view.css">
+<link rel="stylesheet" type="text/css" href="system/css/game.css">
+
+<!----------- デフォルト（ユーザ変更可ファイル） ------------->
+<link rel="stylesheet" type="text/css" href="user/common/css/game.css">
+<link rel="stylesheet" type="text/css" href="user/common/css/scene_view.css">
+<link rel="stylesheet" type="text/css" href="user/common/css/item_list.css">
+<link rel="stylesheet" type="text/css" href="user/common/css/text_box.css">
+<link rel="stylesheet" type="text/css" href="user/common/css/item_view.css">
+
+<!----------- シーン ------------->
+<link rel="stylesheet" type="text/css" href="user/scene/css/scene_front_left.css">
+<link rel="stylesheet" type="text/css" href="user/scene/css/scene_front_right.css">
+<link rel="stylesheet" type="text/css" href="user/scene/css/scene_right.css">
+<link rel="stylesheet" type="text/css" href="user/scene/css/scene_right_open.css">
+<link rel="stylesheet" type="text/css" href="user/scene/css/scene_back_left.css">
+<link rel="stylesheet" type="text/css" href="user/scene/css/scene_back_right.css">
+<link rel="stylesheet" type="text/css" href="user/scene/css/scene_left.css">
+<link rel="stylesheet" type="text/css" href="user/scene/css/scene_clear.css">
+
+<!----------- アイテム ------------->
+<link rel="stylesheet" type="text/css" href="user/item/css/phone_off.css">
+<link rel="stylesheet" type="text/css" href="user/item/css/phone_on.css">
+<link rel="stylesheet" type="text/css" href="user/item/css/bin.css">
+<link rel="stylesheet" type="text/css" href="user/item/css/my.css">
+<link rel="stylesheet" type="text/css" href="user/item/css/key.css">
+<link rel="stylesheet" type="text/css" href="user/item/css/mega.css">
+<link rel="stylesheet" type="text/css" href="user/item/css/mi.css">
+
+<!--------------------- Javascriptリンク ------------------------>
+<!----------- デフォルト ------------->
+<script type="text/javascript" src="system/js/default_function.js"></script>
+<script type="text/javascript" src="user/common/js/variable.js"></script>
+<script type="text/javascript" src="user/common/js/start.js"></script>
+
+<!----------- シーン ------------->
+<script type="text/javascript" src="user/scene/js/scene_front_left.js"></script>
+<script type="text/javascript" src="user/scene/js/scene_front_right.js"></script>
+<script type="text/javascript" src="user/scene/js/scene_right.js"></script>
+<script type="text/javascript" src="user/scene/js/scene_back_left.js"></script>
+<script type="text/javascript" src="user/scene/js/scene_back_right.js"></script>
+<script type="text/javascript" src="user/scene/js/scene_left.js"></script>
+<script type="text/javascript" src="user/scene/js/scene_right_open.js"></script>
+<script type="text/javascript" src="user/scene/js/scene_clear.js"></script>
+
+<!----------- アイテム ------------->
+<script type="text/javascript" src="user/item/js/phone_off.js"></script>
+<script type="text/javascript" src="user/item/js/phone_on.js"></script>
+<script type="text/javascript" src="user/item/js/bin.js"></script>
+<script type="text/javascript" src="user/item/js/my.js"></script>
+<script type="text/javascript" src="user/item/js/mega.js"></script>
+<script type="text/javascript" src="user/item/js/key.js"></script>
+<script type="text/javascript" src="user/item/js/mi.js"></script>
+
+
+
+<title>サンプル</title>
+</head>
+
+<body>
+
+<main>
+
+
+
+<!---------------------- ゲームここから ---------------------->
+<div id="game">
+	<div id="game_view">
+
+
+		<!---------------------- シーン表示 ---------------------->
+		<div id="scene_view">
+
+			<!---------------------- シーン一覧 ---------------------->
+			<div id="scenes">
+				<!---------------------- シーン* ---------------------->
+				<div class="scene" name="scene_front_left" data-visible="yes"><!-- * -->
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="neko" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="mado" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="kagi" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="oki" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="mono" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					
+					<!---------------------- 上下左右ボタン ---------------------->
+					<div class="direction" name="up" onclick=""></div>
+					<div class="direction" name="down" onclick=""></div>
+					<div class="direction" name="left" onclick="pushDirectionButton(this)"></div>
+					<div class="direction" name="right" onclick="pushDirectionButton(this)"></div>
+				</div>
+				
+				<div class="scene" name="scene_front_right" data-visible="no"><!-- * -->
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="ana" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="mado" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					
+					<!---------------------- 上下左右ボタン ---------------------->
+					<div class="direction" name="up" onclick=""></div>
+					<div class="direction" name="down" onclick=""></div>
+					<div class="direction" name="left" onclick="pushDirectionButton(this)"></div>
+					<div class="direction" name="right" onclick="pushDirectionButton(this)"></div>
+				</div>
+				
+				<div class="scene" name="scene_right" data-visible="no"><!-- * -->
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="monooki" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					
+					<!---------------------- 上下左右ボタン ---------------------->
+					<div class="direction" name="up" onclick=""></div>
+					<div class="direction" name="down" onclick=""></div>
+					<div class="direction" name="left" onclick="pushDirectionButton(this)"></div>
+					<div class="direction" name="right" onclick="pushDirectionButton(this)"></div>
+				</div>
+				
+				<div class="scene" name="scene_right_open" data-visible="no"><!-- * -->
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="mega" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					
+					<!---------------------- 上下左右ボタン ---------------------->
+					<div class="direction" name="up" onclick=""></div>
+					<div class="direction" name="down" onclick=""></div>
+					<div class="direction" name="left" onclick="pushDirectionButton(this)"></div>
+					<div class="direction" name="right" onclick="pushDirectionButton(this)"></div>
+				</div>
+				
+				<div class="scene" name="scene_back_left" data-visible="no"><!-- * -->
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="sora" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="mi" data-status="0" onclick="onclickObject(this)" data-visible="no"></div><!-- * -->
+					<div class="object" name="neko" data-status="0" onclick="onclickObject(this)" data-visible="no"></div><!-- * -->
+					
+					<!---------------------- 上下左右ボタン ---------------------->
+					<div class="direction" name="up" onclick=""></div>
+					<div class="direction" name="down" onclick=""></div>
+					<div class="direction" name="left" onclick="pushDirectionButton(this)"></div>
+					<div class="direction" name="right" onclick="pushDirectionButton(this)"></div>
+				</div>
+				
+				<div class="scene" name="scene_back_right" data-visible="no"><!-- * -->
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="sora" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="mi" data-status="0" onclick="onclickObject(this)" data-visible="no"></div><!-- * -->
+					<div class="object" name="neko" data-status="0" onclick="onclickObject(this)" data-visible="no"></div><!-- * -->
+					
+					<!---------------------- 上下左右ボタン ---------------------->
+					<div class="direction" name="up" onclick=""></div>
+					<div class="direction" name="down" onclick=""></div>
+					<div class="direction" name="left" onclick="pushDirectionButton(this)"></div>
+					<div class="direction" name="right" onclick="pushDirectionButton(this)"></div>
+				</div>
+				
+				<div class="scene" name="scene_left" data-visible="no"><!-- * -->
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="tonari" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="mi" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="mi2" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					
+					<!---------------------- 上下左右ボタン ---------------------->
+					<div class="direction" name="up" onclick=""></div>
+					<div class="direction" name="down" onclick=""></div>
+					<div class="direction" name="left" onclick="pushDirectionButton(this)"></div>
+					<div class="direction" name="right" onclick="pushDirectionButton(this)"></div>
+				</div>
+				
+				<div class="scene" name="scene_clear" data-visible="no"><!-- * -->
+					<!---------------------- オブジェクト* ---------------------->
+					
+					<!---------------------- 上下左右ボタン ---------------------->
+					<div class="direction" name="up" onclick=""></div>
+					<div class="direction" name="down" onclick=""></div>
+					<div class="direction" name="left" onclick=""></div>
+					<div class="direction" name="right" onclick=""></div>
+				</div>
+				
+			</div>
+
+			<!---------------------- 立ち絵 ---------------------->
+			<div id="character_image">
+				<div name="left"></div>
+				<div name="center"></div>
+				<div name="right"></div>
+			</div>
+
+
+			<!---------------------- アイテム表示 ---------------------->
+			<div id="item_view_back" onclick="closeItemWindow()"></div>
+			<div id="item_view">
+				<!---------------------- アイテム* ---------------------->
+				<div class="item" name="dummy_item" style="display:none;"></div><!-- ダミーアイテム -->
+				
+				<div class="item" name="phone_off">
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="button" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+				</div>
+				<div class="item" name="phone_on">
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="button" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+					<div class="object" name="call" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+				</div>
+				<div class="item" name="bin">
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+				</div>
+				<div class="item" name="my">
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+				</div>
+				<div class="item" name="key">
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+				</div>
+				<div class="item" name="mega">
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+				</div>
+				<div class="item" name="mi">
+					<!---------------------- オブジェクト* ---------------------->
+					<div class="object" name="zentai" data-status="0" onclick="onclickObject(this)"></div><!-- * -->
+				</div>
+			</div>
+
+
+			<!---------------------- テキストボックス ---------------------->
+			<div id="text_box">
+				<div id="text_box_content" class="flex_box">
+					<div id="text_box_image"></div>
+					<div id="text_box_text"><p>おテキスト</p></div>
+				</div>
+				<div id="name_text">おなまえ</div>
+			</div>
+			<div id="click_box"></div>
+
+
+		</div>
+
+
+		<!---------------------- アイテム一覧表示 ---------------------->
+		<div id="item_list">
+			<!---------------------- アイテムサムネイル* ---------------------->
+			<div class="item_thumbnail" name="dummy_item" data-get="no" style="display:none;"></div><!-- ダミーアイテム -->
+			<div class="item_thumbnail" name="phone_off" data-get="no" onclick="onclickItemThumbnail(this)"></div><!-- * -->
+			<div class="item_thumbnail" name="phone_on" data-get="no" onclick="onclickItemThumbnail(this)"></div><!-- * -->
+			<div class="item_thumbnail" name="bin" data-get="no" onclick="onclickItemThumbnail(this)"></div><!-- * -->
+			<div class="item_thumbnail" name="my" data-get="no" onclick="onclickItemThumbnail(this)"></div><!-- * -->
+			<div class="item_thumbnail" name="key" data-get="no" onclick="onclickItemThumbnail(this)"></div><!-- * -->
+			<div class="item_thumbnail" name="mega" data-get="no" onclick="onclickItemThumbnail(this)"></div><!-- * -->
+			<div class="item_thumbnail" name="mi" data-get="no" onclick="onclickItemThumbnail(this)"></div><!-- * -->
+		</div>
+
+	</div>
+
+	<!---------------------- メニューバー ---------------------->
+	<div id="menu_bar">
+		<!-- * -->
+	</div>
+
+	<!---------------------- 常時表示オブジェクト* ---------------------->
+	<span class="scene_over_object">
+	</span>
+	<span class="scene_over_object">
+	</span>
+
+		
+
+</div>
+<!---------------------- ゲームここまで ---------------------->
+
+
+
+
+</main>
+
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+﻿/* 個別シーンに関する設定 */
+
+@charset "utf-8";/* 文字コードの設定 */
+
+#scenes [name="scene_front_left"]{
+	background-image: url("../../media/image/background/front_left.png");
+}
+
+#scenes [name="scene_front_left"] [name="neko"][data-status="0"]{
+	/* 配置 */
+	top: 58%;
+	left: 10%;
+	
+	/* サイズ */
+	width: 40%;
+	height: 25%;
+	
+	/* 背景 */
+	background-image: url("../../media/image/object/neko.png");
+}
+
+#scenes [name="scene_front_left"] [name="neko"][data-status="1"]{
+	/* 配置 */
+	top: 68%;
+	left: 20%;
+	
+	/* サイズ */
+	width: 40%;
+	height: 25%;
+	
+	/* 背景 */
+	background-image: url("../../media/image/object/neko.png");
+}
+
+#scenes [name="scene_front_left"] [name="mado"][data-status="0"]{
+	/* 配置 */
+	top: 20%;
+	left: 50%;
+	
+	/* サイズ */
+	width: 32%;
+	height: 58%;
+}
+
+#scenes [name="scene_front_left"] [name="kagi"][data-status="0"]{
+	/* 配置 */
+	top: 45%;
+	left: 49%;
+	
+	/* サイズ */
+	width: 5%;
+	height: 8%;
+}
+
+#scenes [name="scene_front_left"] [name="oki"][data-status="0"]{
+	/* 配置 */
+	top: 88%;
+	left: 35%;
+	
+	/* サイズ */
+	width: 30%;
+	height: 12%;
+}
+
+#scenes [name="scene_front_left"] [name="mono"][data-status="0"]{
+	display: none;
+}
+
+#scenes [name="scene_front_left"] [name="mono"][data-status="1"]{
+	/* 配置 */
+	top: 60%;
+	left: 35%;
+	
+	/* サイズ */
+	width: 30%;
+	height: 35%;
+	
+	/* 背景 */
+	background-image: url("../../media/image/item/bin.png");
+	background-position: center bottom;
+}
+
+#scenes [name="scene_front_left"] [name="mono"][data-status="2"]{
+	/* 配置 */
+	top: 60%;
+	left: 35%;
+	
+	/* サイズ */
+	width: 30%;
+	height: 35%;
+	
+	/* 背景 */
+	background-image: url("../../media/image/item/mi.png");
+	background-position: center bottom;
+}
+
